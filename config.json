@@ -1,0 +1,11 @@
+{
+  "DESIGN_NAME": "spi_master",
+  "VERILOG_FILES": "dir::src/*.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "PNR_SDC_FILE": "dir::constraints/spi_master.sdc",
+  "SIGNOFF_SDC_FILE": "dir::constraints/spi_master.sdc",
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 55,
+  "PL_TARGET_DENSITY_PCT": 65
+}
